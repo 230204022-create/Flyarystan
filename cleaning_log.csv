@@ -1,0 +1,6 @@
+step,rows,reason
+raw rows,1213,
+duplicate review_id removed,0,same review served twice
+bad date or score removed,0,cannot be analysed
+reply time < 0 set to missing,12,review edited after the reply
+reply_hours above 99th pct (kept),3,> 3635 h

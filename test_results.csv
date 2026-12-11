@@ -1,0 +1,4 @@
+hypothesis,H0,test,statistic,p_value,effect,decision
+H0-1,share 1-2 stars: check-in = other,chi-square,21.4,3.7290458462516203e-06,check-in 77.0% vs other 53.8% negative (n=113 vs 1100),H0 rejected
+H0-2,share of check-in reviews: before = after 2023-08-03,chi-square,23.04,1.5855805032980353e-06,before 6.4% of 800 vs after 15.0% of 413,H0 rejected
+H0-3,share with company reply: check-in = other,chi-square,0.37,0.5406250446052033,check-in 18.6% vs other 21.5% answered,H0 not rejected
